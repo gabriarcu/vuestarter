@@ -1,5 +1,7 @@
 # vuestarter
 
+Questo è un progetto di base configurato con [Vue.js](https://vuejs.org/) e [Vuetify](https://vuetifyjs.com/).
+
 ## Project setup
 ```
 npm install
